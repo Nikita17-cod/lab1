@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0" name="viewport">
+  <meta content="Web development services and skills showcase" name="description">
+  <link href="assets/img/volkswagen-seeklogo.png" rel="shortcut icon" type="image/png">
+  <link href="https://fonts.gstatic.com" rel="preconnect">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- Подключаем иконочный шрифт fontawesome -->
+  <link href="assets/vendors/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <title>VW info Зворотній зв'язок</title>
+</head>
+
+<body>
+  <header class="header">
+
+    <div class="container">
+      <nav class="header-menu">
+
+        <div class="header-logo">
+          <img class="header-logo__img" src="assets/img/volkswagen-1.svg" alt="logo">
+          <h1 class="header-logo__text">Енциклопедія Volkswagen</h1>
+        </div>
+        <div class="header-navbar">
+          <!-- <div class="header-navbar__btn">
+            <span class="header-navbar__btn-row"></span>
+            <span class="header-navbar__btn-row"></span>
+            <span class="header-navbar__btn-row"></span>
+          </div> -->
+          <div class="header-navbar__buttons">
+            <a href="index.html"><button class="btn">Головна сторінка</button></a>
+            <a href="index2.html"><button class="btn">Покоління</button></a>
+            <a href="index4.html"><button class="btn">Розділ про Some2</button></a>
+
+            <a href=""><button class="btn">Зворотній зв’язок</button></a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+  </header>
+
+
+
+
+
+
+  <main class="main">
+    <div class="container">
+      <h2 class="title">Форма зворотнього зв’язку</h2>
+      <form>
+
+        <fieldset>
+          <legend>Персональна інформація</legend>
+
+          <label for="name">Прізвище та ім’я:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="age">Вік:</label>
+          <input type="number" id="age" name="age" min="1" max="120" required>
+
+          <label for="education">Освіта:</label>
+          <select id="education" name="education" required>
+            <option value="">Оберіть...</option>
+            <option value="повна">Повна</option>
+            <option value="неповна">Неповна</option>
+            <option value="вища">Вища</option>
+            <option value="професійна">Професійна</option>
+          </select>
+        </fieldset>
+
+
+        <label for="purpose">Мета зворотнього зв’язку:</label>
+        <select id="purpose" name="purpose" required>
+          <option value="">Оберіть...</option>
+          <option value="співпраця">Співпраця</option>
+          <option value="скарга">Скарга на порушення права власності</option>
+          <option value="пропозиція">Пропозиція</option>
+          <option value="помилка">Наявність помилки</option>
+        </select>
+
+
+        <label for="details">Детально:</label>
+        <textarea id="details" name="details" maxlength="500"
+          placeholder="Введіть повідомлення (до 500 символів)"></textarea>
+
+        <div class="checkbox">
+          <p>Даю згоду на обробку інформації</p>
+          <input type="checkbox" required>
+        </div>
+
+        <button class="btn" type="submit">Відправити</button>
+        <button class="btn" type="reset">Очистити</button>
+      </form>
+    </div>
+  </main>
+
+
+
+
+
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__adress">
+          <p>м. Києв<br>вул. Ломоносова 55</p>
+        </div>
+        <div class="footer__contact">
+          <a href="tel:+380677356753">+380677356753</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Подключаем наш основной скрипт, с которым будем работать -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
